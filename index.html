@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>استوديو عبدالرحمن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+/* VOICE occasion: a filmmaker's showcase, rich and calm
+   IDEA a small cinema at night: marquee bulbs, a velvet-framed screen, each film a poster on the wall
+   PICTURE the showreel playing on the curtained screen, then the posters themselves
+   COLOUR espresso night ground, velvet crimson support, brass gold accent from the studio's own end cards
+   TYPE Reem Kufi for titles + IBM Plex Sans Arabic for text
+   LAYOUT laptop: marquee bar, wide screen with title under it, poster grid; phone: one column, screen first */
+:root{color-scheme:dark;--bg:#140d0a;--bg2:#1d1410;--ink:#f6ece0;--mute:#c9b8a6;--gold:#e8b64c;--gold2:#ffd98a;--velvet:#7a1b1f;--line:rgba(232,182,76,.28)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(40px,6vw,88px)}
+/* marquee */
+.top{position:sticky;top:0;z-index:20;background:rgba(20,13,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;min-height:64px}
+.brand{font-family:"Reem Kufi",sans-serif;font-size:22px;font-weight:700;color:var(--gold2);text-decoration:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:var(--mute);padding:10px 12px;border-radius:8px;font-size:15px}
+.nav a:hover,.nav a:focus-visible{color:var(--ink);background:rgba(232,182,76,.12)}
+.bulbs{height:6px;background:radial-gradient(circle,var(--gold2) 0 2px,transparent 2.6px) 0 50%/18px 6px repeat-x;opacity:.75}
+/* screen */
+.hall{background:radial-gradient(120% 70% at 50% 0,#2a1914 0,var(--bg) 70%)}
+.stage{position:relative;padding:clamp(10px,2vw,22px);border-radius:18px;background:linear-gradient(90deg,var(--velvet),#4a0f12 6%,#1a0c0a 12%,#1a0c0a 88%,#4a0f12 94%,var(--velvet));box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.stage::before,.stage::after{content:"";position:absolute;top:0;bottom:0;width:clamp(14px,3vw,40px);background:repeating-linear-gradient(90deg,#8e2228 0 6px,#5c1216 6px 12px);border-radius:18px 0 0 18px;opacity:.9}
+.stage::before{right:0;border-radius:0 18px 18px 0}
+.stage::after{left:0}
+.screen{position:relative;z-index:1;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;outline:2px solid rgba(232,182,76,.45);outline-offset:3px;margin-inline:clamp(14px,3vw,40px)}
+.screen video{width:100%;height:100%;object-fit:cover}
+.sound{position:absolute;bottom:12px;left:12px;z-index:2;font:500 14px "IBM Plex Sans Arabic",sans-serif;color:var(--ink);background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(24px,4vw,44px)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);color:var(--gold2);letter-spacing:0}
+.hero p{margin:0;font-size:18px;color:var(--mute);max-width:36em}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--gold);color:var(--gold2);background:transparent;cursor:pointer;font:inherit;font-weight:700}
+.btn.solid{background:var(--gold);color:#1d1208;border-color:var(--gold)}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible,.chip:focus-visible,.card:focus-visible,.lb button:focus-visible,.sound:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.facts li{border-top:1px solid var(--line);padding-top:10px}
+.facts b{display:block;font:700 clamp(26px,3vw,34px)/1.1 "Reem Kufi",sans-serif;color:var(--ink)}
+.facts span{font-size:14px;color:var(--mute)}
+/* work */
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.head h2{font-size:clamp(30px,4vw,44px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:#1d1208;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px);grid-auto-flow:dense}
+.card{position:relative;display:block;padding:0;border:0;background:none;color:inherit;text-align:start;cursor:pointer;font:inherit}
+.card .ph{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+.card.wide{grid-column:span 2}
+.card.wide .ph{aspect-ratio:auto;height:calc(100% - 78px);min-height:220px}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.04)}
+.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,6,4,.75),transparent 45%)}
+.play{position:absolute;z-index:1;inset:auto auto 14px 14px;width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.play svg{width:20px;height:20px;margin-left:3px}
+.dur{position:absolute;z-index:1;top:12px;right:12px;font-size:13px;font-weight:700;background:rgba(0,0,0,.6);padding:3px 10px;border-radius:999px;font-variant-numeric:tabular-nums}
+.card h3{font-size:20px;margin-top:12px}
+.card .kind{font-size:14px;color:var(--gold)}
+.card[hidden]{display:none}
+/* about */
+.about{background:var(--bg2);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.split .card .ph{aspect-ratio:9/16}
+.svc{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}}
+.svc li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border-radius:14px;background:rgba(232,182,76,.06);border:1px solid var(--line)}
+.svc i{width:40px;height:40px;border-radius:10px;background:var(--velvet);display:grid;place-items:center;font-style:normal;color:var(--gold2)}
+.svc i svg{width:22px;height:22px}
+.svc b{display:block;font-size:17px}
+.svc span{color:var(--mute);font-size:15px}
+.about h2{font-size:clamp(30px,4vw,44px)}
+.about p{color:var(--mute);font-size:17px;max-width:38em}
+/* contact */
+.cta{text-align:start;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:clamp(24px,4vw,44px);border-radius:20px;background:linear-gradient(120deg,var(--velvet),#3d0d10);border:1px solid var(--line)}
+.cta h2{font-size:clamp(28px,3.6vw,40px);color:var(--gold2)}
+.cta p{margin:6px 0 0;color:#ead6c4}
+footer{padding-block:28px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,5,4,.94);display:none;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;padding:max(16px,3vh) max(16px,4vw);align-items:center}
+.lb.open{display:grid}
+.lb .vbox{height:100%;max-height:calc(100svh - 6vh);display:grid;place-items:center;min-height:0}
+.lb video{max-height:calc(100svh - 2 * max(16px,3vh));width:auto;max-width:100%;border-radius:12px;background:#000;outline:2px solid rgba(232,182,76,.45);outline-offset:3px}
+.lb aside h3{font-size:clamp(26px,3vw,36px);color:var(--gold2)}
+.lb aside .kind{color:var(--gold);font-size:15px;margin-top:4px}
+.lb aside p{color:var(--mute)}
+.lb .ctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.lb button{min-height:44px;min-width:44px;border-radius:999px;border:1px solid var(--line);background:rgba(232,182,76,.08);color:var(--ink);font:500 15px "IBM Plex Sans Arabic",sans-serif;padding:0 16px;cursor:pointer}
+.lb .x{position:absolute;top:14px;left:14px;font-size:22px;padding:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.wide{grid-column:span 2}.card.wide .ph{height:auto;aspect-ratio:16/9;min-height:0}.split{grid-template-columns:minmax(0,1fr)}.split .card{max-width:300px;margin-inline:auto}.facts{grid-template-columns:repeat(3,minmax(0,1fr))}.nav a{padding:10px 8px;font-size:14px}.card h3{font-size:17px}.lb{grid-template-columns:minmax(0,1fr);align-content:start;overflow-y:auto}.lb .vbox{max-height:70svh;height:auto}.lb video{max-height:70svh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">استوديو عبدالرحمن</a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#work">الأعمال</a>
+      <a href="#about">عن الاستوديو</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+  <div class="bulbs" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+  <section class="hall band">
+    <div class="wrap">
+      <div class="stage">
+        <div class="screen">
+          <video id="reel" src="media/showreel.mp4" poster="media/showreel.jpg" autoplay muted loop playsinline preload="auto" aria-label="فيديو تعريفي بأعمال الاستوديو"></video>
+          <button class="sound" id="snd" type="button">شغّل الصوت</button>
+        </div>
+      </div>
+      <div class="hero">
+        <div>
+          <h1>استوديو عبدالرحمن</h1>
+          <p>إعلانات متحركة، وأفلام تاريخية قصيرة ثلاثية الأبعاد، ومونتاج بيحوّل التصوير الخام لإعلان يشد من أول ثانية.</p>
+          <div class="acts">
+            <a class="btn solid" href="#work">شوف الأعمال</a>
+            <a class="btn" href="#contact">اطلب إعلانك</a>
+          </div>
+        </div>
+        <ul class="facts" id="facts"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="head">
+        <h2>الأعمال</h2>
+        <div class="chips" id="chips" role="group" aria-label="تصفية الأعمال"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="about band" id="about">
+    <div class="wrap">
+      <div>
+        <h2>الفرق في الإخراج</h2>
+        <p>الإعلان الرخيص بيبان من أول ثانية: إضاءة مسطحة، حركة من غير روح، وصوت ملهوش وزن. هنا كل فيديو بيتبني من الصفر، من الفكرة والكتابة لحد آخر صوت.</p>
+        <ul class="svc">
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></i><div><b>إعلانات متحركة</b><span>رسوم ثنائية وثلاثية الأبعاد بقصة وشخصيات، زي «طلبات أيام الباشوات» و«سبوتيفاي ١٨٩٥».</span></div></li>
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></i><div><b>أفلام تاريخية قصيرة</b><span>عوالم ثلاثية الأبعاد مبنية في بلندر، وشخصيات متحركة وراوي، زي «الظاهر بيبرس» و«سرقة الموناليزا».</span></div></li>
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h7v12H4zM13 6h7v12h-7z"/><path d="M11 12h2"/></svg></i><div><b>مونتاج ريفيوهات ومنتجات</b><span>التصوير الخام بيتحوّل لإعلان بإيقاع وجرافيك وصوت. شوف الفرق بنفسك في فيديوهات «قبل وبعد».</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>عندك منتج محتاج إعلان؟</h2>
+          <p>ابعت فكرتك، والاستوديو يحوّلها لفيديو يتشاف.</p>
+        </div>
+        <a class="btn solid" href="#work">ابدأ من الأعمال</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>استوديو عبدالرحمن</span><span id="yr"></span></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbT">
+  <button class="x" id="lbX" type="button" aria-label="إغلاق">✕</button>
+  <div class="vbox"><video id="lbV" controls playsinline preload="metadata"></video></div>
+  <aside>
+    <h3 id="lbT"></h3>
+    <div class="kind" id="lbK"></div>
+    <p id="lbD"></p>
+    <div class="ctl">
+      <button type="button" id="lbP">السابق</button>
+      <button type="button" id="lbN">التالي</button>
+    </div>
+  </aside>
+</div>
+
+<script>
+{
+const CATS={ads:"إعلانات متحركة",hist:"أفلام تاريخية",edit:"مونتاج قبل وبعد"};
+const W=[
+ {id:"talabat",t:"طلبات أيام الباشوات",c:"ads",d:46.9,x:"إعلان تخيّلي مرسوم: الباشا بيطلب من مطعم وسط البلد، والطبق بيطلع من المطبخ الحامي، والمرسال بيطير بالعجلة في الشوارع، وقبل ما يمشي بيطلع دفتر التقييم."},
+ {id:"spotify",t:"سبوتيفاي ١٨٩٥",c:"ads",d:48.7,x:"إعلان تخيّلي ثلاثي الأبعاد: فرقة عرائس ماريونيت بتعزف على مسرح خشب صغير بإضاءة دافية، كأن التطبيق اتعمل من أكتر من ١٣٠ سنة."},
+ {id:"baybars",t:"الظاهر بيبرس",c:"hist",d:56.5,x:"فيلم تاريخي قصير ثلاثي الأبعاد مبني بالكامل في بلندر: من سوق العبيد لعرش مصر، بعالم وشخصيات مرسومة بالحبر."},
+ {id:"monalisa",t:"سرقة الموناليزا",c:"hist",d:85,x:"باريس ١٩١١: عامل بسيط بيستخبى ليلة كاملة جوه اللوفر وبيخرج بأشهر لوحة في الدنيا تحت معطفه. فيلم قصير ثلاثي الأبعاد."},
+ {id:"oraimo",t:"ريفيو سماعات أورايمو",c:"edit",d:56.8,x:"ريفيو حقيقي لسماعات أورايمو سبيس بادز: التصوير الخام جنب النسخة بعد المونتاج، بالجرافيك والإيقاع والصوت."},
+ {id:"khayrat",t:"إعلان خيرات",c:"edit",d:52,x:"لقطات منتجات خيرات قبل المونتاج وبعده: نفس التصوير، بس بتلوين وإيقاع وجرافيك بيخلّوه إعلان.",wide:1},
+ {id:"abdcomp",t:"الفرق في الإخراج",c:"ads",d:54.1,x:"إيه اللي بيفرّق الإعلان الرخيص عن الاحترافي؟ الإضاءة والحركة والصوت، متشرحين خطوة خطوة، ومعاهم نماذج من الأعمال."}
+];
+const AR=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const T=s=>{s=Math.round(s);return AR(Math.floor(s/60)+":"+String(s%60).padStart(2,"0"))};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PLAY='<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#1d1208"/></svg>';
+const card=(w,i)=>`<button class="card${w.wide?" wide":""}" type="button" data-i="${i}" data-c="${w.c}"><div class="ph"><img src="media/${esc(w.id)}.jpg" alt="" loading="lazy"><span class="dur">${T(w.d)}</span><span class="play" aria-hidden="true">${PLAY}</span></div><h3>${esc(w.t)}</h3><div class="kind">${esc(CATS[w.c])}</div></button>`;
+const grid=document.getElementById("grid");
+grid.innerHTML=W.map(card).join("");
+const total=W.reduce((a,w)=>a+w.d,0);
+document.getElementById("facts").innerHTML=[[AR(W.length),"فيديو في المعرض"],[AR(Math.round(total/60)),"دقيقة عرض"],[AR(3),"أنواع شغل"]].map(f=>`<li><b>${f[0]}</b><span>${f[1]}</span></li>`).join("");
+document.getElementById("yr").textContent=AR(new Date().getFullYear());
+const chips=document.getElementById("chips");
+const keys=[["all","الكل"],...Object.entries(CATS)];
+chips.innerHTML=keys.map(([k,l],i)=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${i===0}">${l}</button>`).join("");
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;
+  for(const c of chips.children)c.setAttribute("aria-pressed",c===b);
+  const k=b.dataset.k;for(const c of grid.children)c.hidden=!(k==="all"||c.dataset.c===k)});
+const lb=document.getElementById("lb"),v=document.getElementById("lbV");
+const reel=document.getElementById("reel"),snd=document.getElementById("snd");
+let cur=-1,last=null;
+const show=i=>{cur=(i+W.length)%W.length;const w=W[cur];
+  v.poster="media/"+w.id+".jpg";v.src="media/"+w.id+".mp4";
+  document.getElementById("lbT").textContent=w.t;
+  document.getElementById("lbK").textContent=CATS[w.c]+" · "+T(w.d);
+  document.getElementById("lbD").textContent=w.x;
+  const p=v.play();if(p&&p.catch)p.catch(()=>{})};
+const open=i=>{last=document.activeElement;reel.pause();lb.classList.add("open");document.body.style.overflow="hidden";show(i);document.getElementById("lbX").focus()};
+const close=()=>{v.pause();v.removeAttribute("src");v.load();lb.classList.remove("open");document.body.style.overflow="";if(!matchMedia("(prefers-reduced-motion: reduce)").matches)reel.play().catch(()=>{});if(last)last.focus()};
+document.addEventListener("click",e=>{const c=e.target.closest(".card");if(c)open(+c.dataset.i)});
+document.getElementById("lbX").onclick=close;
+document.getElementById("lbN").onclick=()=>show(cur+1);
+document.getElementById("lbP").onclick=()=>show(cur-1);
+lb.addEventListener("click",e=>{if(e.target===lb)close()});
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;
+  if(e.key==="Escape")close();else if(e.key==="ArrowLeft")show(cur+1);else if(e.key==="ArrowRight")show(cur-1)});
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){reel.removeAttribute("autoplay");reel.pause()}
+snd.onclick=()=>{reel.muted=!reel.muted;snd.textContent=reel.muted?"شغّل الصوت":"اكتم الصوت";if(!reel.muted)reel.play().catch(()=>{})};
+}
+</script>
+</body>
+</html>
